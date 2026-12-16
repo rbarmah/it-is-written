@@ -1,0 +1,97 @@
+[
+ {
+  "id": "W01-01-01",
+  "world": "Glass District",
+  "arc": "The offer after six rejections",
+  "episode": 1,
+  "site": "Lift lobby",
+  "marker": "W01_Site1",
+  "situation": "Sixth rejection before breakfast",
+  "anchor": "F",
+  "mode": "Confession",
+  "question": "Which verse connects holding fast our profession with the faithfulness of the One who promised?",
+  "choices": [
+   "Philippians 4:6",
+   "Hebrews 10:23",
+   "Psalms 56:3",
+   "James 1:5"
+  ],
+  "answer": "Hebrews 10:23",
+  "reveal": "Let us hold fast the profession of our faith without wavering; (for he is faithful that promised;)",
+  "focus": "God is faithful even while my answer is pending.",
+  "action": "Speak or sign the line and choose one honest next step",
+  "note": "Keep hope separate from a guaranteed offer.",
+  "decision": "Make a plan",
+  "pathA": "Place a dated reminder on the board",
+  "pathB": "Ask a companion to check back",
+  "echoA": "A reminder returns at the next site",
+  "echoB": "A companion offers a second perspective",
+  "next": "W01-01-02",
+  "stages": [
+   {
+    "question": "Which verse connects holding fast our profession with the faithfulness of the One who promised?",
+    "answer": "Hebrews 10:23",
+    "choices": [
+     "Philippians 4:6",
+     "Hebrews 10:23",
+     "Psalms 56:3",
+     "James 1:5"
+    ],
+    "reveal": "Let us hold fast the profession of our faith without wavering; (for he is faithful that promised;)",
+    "action": "Speak or sign the line and choose one honest next step",
+    "when": "On arrival",
+    "change": "A reminder returns at the next site / A companion offers a second perspective"
+   }
+  ],
+  "resolution": "action",
+  "outcome": ""
+ },
+ {
+  "id": "W01-01-02",
+  "world": "Glass District",
+  "arc": "The second stall",
+  "episode": 2,
+  "site": "food kiosks",
+  "marker": "W01_Meal",
+  "situation": "The second stall",
+  "anchor": "l",
+  "mode": "Action",
+  "question": "Which teaching describes sitting down to count the cost of a tower?",
+  "choices": [
+   "Ephesians 4:25",
+   "Luke 14:28",
+   "Romans 12:18",
+   "Proverbs 11:13"
+  ],
+  "answer": "Luke 14:28",
+  "reveal": "For which of you, intending to build a tower, sitteth not down first, and counteth the cost, whether he have sufficient to finish it?",
+  "focus": "Count the cost",
+  "action": "Compare two plans including the time and money each consumes",
+  "note": "The tower illustrates discipleship. Budgeting here is an analogy.",
+  "decision": "Make a plan",
+  "pathA": "Place a dated reminder on the board",
+  "pathB": "Ask a companion to check back",
+  "echoA": "A reminder returns at the next site",
+  "echoB": "A companion offers a second perspective",
+  "next": "EPILOGUE",
+  "stages": [
+   {
+    "question": "Which teaching describes sitting down to count the cost of a tower?",
+    "answer": "Luke 14:28",
+    "choices": [
+     "Ephesians 4:25",
+     "Luke 14:28",
+     "Romans 12:18",
+     "Proverbs 11:13"
+    ],
+    "reveal": "For which of you, intending to build a tower, sitteth not down first, and counteth the cost, whether he have sufficient to finish it?",
+    "action": "Compare two plans including the time and money each consumes",
+    "when": "On arrival",
+    "change": "A reminder returns at the next site / A companion offers a second perspective"
+   }
+  ],
+  "resolution": "action",
+  "outcome": "",
+  "catalogue_situation": "Last fare or printed CVs"
+ }
+]

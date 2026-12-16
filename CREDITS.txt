@@ -1,0 +1,6 @@
+It Is Written - credits
+Characters: MakeHuman / MPFB asset packs (CC0)
+Props, textures and sky: Poly Haven (CC0)
+Body movements: Adobe Mixamo
+3D engine: three.js (MIT licence, see lib/three-LICENSE.txt)
+Scripture: King James Bible
