@@ -4,3 +4,10 @@ Props, textures and sky: Poly Haven (CC0)
 Body movements: Adobe Mixamo
 3D engine: three.js (MIT licence, see lib/three-LICENSE.txt)
 Scripture: King James Bible
+Sounds:
+  Birds: kvgarlic, freesound.org 156826 (CC0)
+  City street: gezortenplotz, freesound.org 44796 (Creative Commons Attribution), shortened and looped
+  Cafe voices: stephan, soundbible.com 1664 (public domain)
+  Fire: ezwa, soundbible.com 1543 (public domain)
+  Footsteps: Kenney Impact Sounds (CC0)
+  Phone, pen, coins, shop and other effects: SFX Kit by Wyzowl (CC0)
